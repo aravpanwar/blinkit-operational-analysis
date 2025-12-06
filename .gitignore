@@ -1,0 +1,50 @@
+# ========== VIRTUAL ENVIRONMENTS ==========
+blinkit_venv/
+venv/
+env/
+.venv/
+*.env
+
+# ========== DATA FILES ==========
+data/
+*.csv
+*.xlsx
+*.xls
+*.json
+*.parquet
+*.feather
+*.pkl
+*.pickle
+
+# ========== OUTPUTS ==========
+outputs/
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.html
+*.log
+
+# ========== PYTHON ==========
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.coverage
+.tox/
+
+# ========== IDE & EDITOR ==========
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ========== OPERATING SYSTEM ==========
+.DS_Store
+Thumbs.db
